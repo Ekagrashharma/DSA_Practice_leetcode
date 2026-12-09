@@ -6,14 +6,7 @@
 // │  Synced by  : LeetSync Pro
 // └──────────────────────────────────────────────────────┘
 
-Arrays.fill(prime, true);
-
-        prime[0] = false;
-        prime[1] = false;
-
-        for (int i = 2; i <= (n - 1) / i; i++) {
-
-            if (prime[i]) {
+if (prime[i]) {
 
                 for (int j = i * i; j < n; j += i) {
                     prime[j] = false;
@@ -29,5 +22,11 @@ Arrays.fill(prime, true);
             }
         }
 
-        return count;
-    }
+        for (int i = 2; i <= (n - 1) / i; i++) {
+
+        prime[1] = false;
+        prime[0] = false;
+
+        Arrays.fill(prime, true);
+
+        boolean[] prime = new boolean[n];
