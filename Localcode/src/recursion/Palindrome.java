@@ -1,4 +1,6 @@
-public class palindrome {
+package recursion ;
+
+public class Palindrome {
 
     public static void main(String[] args) {
         rec(8);

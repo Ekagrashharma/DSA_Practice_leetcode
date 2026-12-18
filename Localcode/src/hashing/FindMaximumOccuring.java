@@ -1,5 +1,6 @@
+package hashing;
 
-public class findmaximumOccuring {
+public class FindMaximumOccuring {
 
     public static void main(String[] args) {
 
