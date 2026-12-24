@@ -1,27 +1,22 @@
-{
+
   // Use IntelliSense to learn about possible attributes.
   // Hover to view descriptions of existing attributes.
   // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+{
   "version": "0.2.0",
   "configurations": [
     {
       "type": "java",
-      "name": "Current File",
+      "name": "ReverseNumber",
       "request": "launch",
-      "mainClass": "${file}"
-    },
-    {
-      "type": "java",
-      "name": "MaximumFrequency",
-      "request": "launch",
-      "mainClass": "arrays.MaximumFrequency",
+      "mainClass": "recursion.ReverseNumber",
       "projectName": "DSA_Practice_leetcode_aa2d2c1d"
     },
     {
       "type": "java",
-      "name": "FindMaximumOccuring",
+      "name": "Palindrome",
       "request": "launch",
-      "mainClass": "hashing.FindMaximumOccuring",
+      "mainClass": "recursion.Palindrome",
       "projectName": "DSA_Practice_leetcode_aa2d2c1d"
     },
     {
@@ -32,11 +27,14 @@
       "projectName": "DSA_Practice_leetcode_aa2d2c1d"
     },
     {
-      "type": "java",
-      "name": "Palindrome",
+      "type": "node",
       "request": "launch",
-      "mainClass": "recursion.Palindrome",
-      "projectName": "DSA_Practice_leetcode_aa2d2c1d"
+      "name": "Debug Current File",
+      "program": "${file}",
+      "console": "internalConsole",
+      "skipFiles": [
+        "<node_internals>/**"
+      ]
     }
   ]
 }
