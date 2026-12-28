@@ -19,7 +19,7 @@ HashMap<Character, Integer> map = new HashMap<>();
             if(!reverseMap.containsKey(c2)){
                 reverseMap.put(c2, i);
             }
-// !m1.get(s1.charAt(i)).equals(m2.get(s2.charAt(i)))
+
             if(!map.get(c1).equals(reverseMap.get(c2))){
                 return false;
             }
