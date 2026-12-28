@@ -6,7 +6,9 @@
 // │  Synced by  : LeetSync Pro
 // └──────────────────────────────────────────────────────┘
 
-HashMap<Character, Integer> map = new HashMap<>();
+class Solution {
+    public boolean isIsomorphic(String s, String t) {
+        HashMap<Character, Integer> map = new HashMap<>();
         HashMap<Character, Integer> reverseMap = new HashMap<>();
 
         for(int i=0; i < s.length(); ++i){
@@ -24,5 +26,3 @@ HashMap<Character, Integer> map = new HashMap<>();
                 return false;
             }
         }
-    public boolean isIsomorphic(String s, String t) {
-class Solution {
