@@ -11,7 +11,7 @@ class Solution {
         HashMap<Character, Integer> map = new HashMap<>();
         HashMap<Character, Integer> reverseMap = new HashMap<>();
 
-        for(int i=0; i < s.length(); ++i){
+        for(int i=0; i < s.length(); i++){
             char c1 = s.charAt(i);
             char c2 = t.charAt(i);
 
