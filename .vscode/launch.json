@@ -7,6 +7,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "LargestElement",
+      "request": "launch",
+      "mainClass": "arrays.LargestElement",
+      "projectName": "DSA_Practice_leetcode_aa2d2c1d"
+    },
+    {
+      "type": "java",
       "name": "SecondFrequent",
       "request": "launch",
       "mainClass": "hashing.SecondFrequent",
